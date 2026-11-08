@@ -11,6 +11,7 @@ namespace key_luxery1
 	public partial class uProducts : UserControl
 	{
 		private sharedClass db = new sharedClass();
+		string username = Properties.Settings.Default.username;
 
 		// Pagination state variables
 		private int currentPage = 1;
@@ -328,8 +329,8 @@ namespace key_luxery1
 
 									string status = row.Cell(7).Value.ToString();
 
-									string query = @"INSERT INTO tblProduct 
-									(product_name, category, price, UnitCost, quantity, barcode, status, date, deleted) 
+									string query = $@"INSERT INTO tblProduct 
+									(product_name, category, price, UnitCost, quantity, barcode, status, date, deleted,ref) 
 									VALUES 
 									('" + productName.Replace("'", "''") + "', '" +
 										  category.Replace("'", "''") + "', " +
@@ -337,7 +338,7 @@ namespace key_luxery1
 										  unitCost + ", " +
 										  quantity + ", " +
 										  barcode + ", '" + // Fixed the space inside the quote here
-										  status.Replace("'", "''") + "', GETDATE(), 0)";
+										  status.Replace("'", "''") + "', GETDATE(), 0,'" + username + "')";
 
 
 									db.ExecuteQueries(query);

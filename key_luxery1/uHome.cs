@@ -311,12 +311,13 @@ namespace key_luxery1
 		public event EventHandler AddProductRequested;
 		public event EventHandler AddCustomerRequested;
 
-		frmManageSale manageSale = new frmManageSale();
 		frmManageCustomer manageCustomer = new frmManageCustomer();
 		frmManageProduct manageProduct = new frmManageProduct();
 		
-		private void btnNewSale_Click(object sender, EventArgs e) => manageSale.ShowDialog();
-		private void btnNewInvoice_Click(object sender, EventArgs e) => manageSale.ShowDialog();
+		//private void btnNewSale_Click(object sender, EventArgs e) => manageSale.ShowDialog();
+		private void btnNewInvoice_Click(object sender, EventArgs e) {
+
+			frmManageSale manageSale = new frmManageSale(); manageSale.ShowDialog(); }
 		private void btnAddProduct_Click(object sender, EventArgs e) => manageProduct.ShowDialog();
 		private void btnAddCustomer_Click(object sender, EventArgs e) => manageCustomer.ShowDialog();
 

@@ -11,6 +11,7 @@ namespace key_luxery1
 	public partial class frmManageUser : Form
 	{
 		private sharedClass db = new sharedClass();
+		string username = Properties.Settings.Default.username;
 
 		public frmManageUser()
 		{
@@ -134,14 +135,15 @@ namespace key_luxery1
 				string dateVal = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
 
 				// Build the INSERT statement carefully
-				string query = "INSERT INTO tblUser (userName, passWord, role, recoveryQuestion, recoveryAnswer, user_Status, date) VALUES ("
+				string query = "INSERT INTO tblUser (userName, passWord, role, recoveryQuestion, recoveryAnswer, user_Status, date,ref) VALUES ("
 								+ $"'{userNameVal}', "
 								+ $"{passwordVal}, "
 								+ $"{roleVal}, "
 								+ $"{questionVal}, "
 								+ $"{answerVal}, "
 								+ $"{statusVal}, "
-								+ $"'{dateVal}')";
+								+ $"'{dateVal}'," +
+								$"'{username}')";
 
 				// Execute and refresh
 				db.ExecuteQueries(query);
@@ -177,7 +179,9 @@ namespace key_luxery1
 							   $"role = '{cmbRole.Text.Trim().Replace("'", "''")}', " +
 							   $"recoveryQuestion = '{cmbRecoveryQuestion.Text.Trim().Replace("'", "''")}', " +
 							   $"recoveryAnswer = '{txtRecoveryAnswer.Text.Trim().Replace("'", "''")}', " +
-							   $"user_Status = '{cmbStatus.Text.Trim().Replace("'", "''")}' " +
+							   $"user_Status = '{cmbStatus.Text.Trim().Replace("'", "''")}' ," +
+							   $"last_updated = '{DateTime.Now}' ," +
+							   $"ref = '{username}' " +
 							   $"WHERE user_id = {txtUserId.Text.Trim()}";
 
 				db.ExecuteQueries(query);

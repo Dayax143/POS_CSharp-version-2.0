@@ -203,5 +203,51 @@ namespace key_luxery1
 				MessageBox.Show(ex.Message);
 			}
 		}
+
+		// ADD these two methods inside your existing sharedClass (keep everything else as is).
+		// They reuse GetConnection() but accept SqlParameters, so user input is never concatenated into SQL.
+
+		// Parameterized SELECT -> DataTable
+		public static DataTable GetDataParam(string _query, params SqlParameter[] parameters)
+		{
+			DataTable dt = new DataTable();
+			try
+			{
+				using (SqlConnection con = GetConnection())
+				using (SqlCommand cmd = new SqlCommand(_query, con))
+				{
+					if (parameters != null) cmd.Parameters.AddRange(parameters);
+					using (SqlDataAdapter adapter = new SqlDataAdapter(cmd))
+					{
+						adapter.Fill(dt);
+					}
+				}
+			}
+			catch (Exception ex)
+			{
+				MessageBox.Show(ex.Message);
+			}
+			return dt;
+		}
+
+		// Parameterized INSERT/UPDATE/DELETE -> rows affected (-1 on error)
+		public static int ExecuteNonQueryParam(string _query, params SqlParameter[] parameters)
+		{
+			try
+			{
+				using (SqlConnection con = GetConnection())
+				using (SqlCommand cmd = new SqlCommand(_query, con))
+				{
+					if (parameters != null) cmd.Parameters.AddRange(parameters);
+					con.Open();
+					return cmd.ExecuteNonQuery();
+				}
+			}
+			catch (Exception ex)
+			{
+				MessageBox.Show(ex.Message);
+				return -1;
+			}
+		}
 	}
 }

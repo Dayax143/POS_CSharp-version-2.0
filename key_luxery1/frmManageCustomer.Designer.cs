@@ -56,6 +56,7 @@
 			// 
 			this.lblTitle.AutoSize = true;
 			this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
+			this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblTitle.Location = new System.Drawing.Point(210, 20);
 			this.lblTitle.Name = "lblTitle";
 			this.lblTitle.Size = new System.Drawing.Size(282, 32);
@@ -64,6 +65,7 @@
 			// 
 			// grpCustomerDetails
 			// 
+			this.grpCustomerDetails.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.grpCustomerDetails.Controls.Add(this.cmbstatus);
 			this.grpCustomerDetails.Controls.Add(this.lblID);
 			this.grpCustomerDetails.Controls.Add(this.txtCustomerID);
@@ -79,6 +81,7 @@
 			this.grpCustomerDetails.Controls.Add(this.btnDelete);
 			this.grpCustomerDetails.Controls.Add(this.btnClear);
 			this.grpCustomerDetails.Font = new System.Drawing.Font("Segoe UI", 9F);
+			this.grpCustomerDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.grpCustomerDetails.Location = new System.Drawing.Point(30, 70);
 			this.grpCustomerDetails.Name = "grpCustomerDetails";
 			this.grpCustomerDetails.Size = new System.Drawing.Size(590, 325);
@@ -88,6 +91,9 @@
 			// 
 			// cmbstatus
 			// 
+			this.cmbstatus.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.cmbstatus.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+			this.cmbstatus.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.cmbstatus.FormattingEnabled = true;
 			this.cmbstatus.Location = new System.Drawing.Point(155, 201);
 			this.cmbstatus.Name = "cmbstatus";
@@ -97,6 +103,7 @@
 			// lblID
 			// 
 			this.lblID.AutoSize = true;
+			this.lblID.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblID.Location = new System.Drawing.Point(30, 40);
 			this.lblID.Name = "lblID";
 			this.lblID.Size = new System.Drawing.Size(94, 20);
@@ -105,6 +112,8 @@
 			// 
 			// txtCustomerID
 			// 
+			this.txtCustomerID.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.txtCustomerID.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtCustomerID.Location = new System.Drawing.Point(155, 37);
 			this.txtCustomerID.Name = "txtCustomerID";
 			this.txtCustomerID.Size = new System.Drawing.Size(395, 27);
@@ -113,6 +122,7 @@
 			// lblName
 			// 
 			this.lblName.AutoSize = true;
+			this.lblName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblName.Location = new System.Drawing.Point(30, 80);
 			this.lblName.Name = "lblName";
 			this.lblName.Size = new System.Drawing.Size(119, 20);
@@ -121,6 +131,8 @@
 			// 
 			// txtCustomerName
 			// 
+			this.txtCustomerName.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.txtCustomerName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtCustomerName.Location = new System.Drawing.Point(155, 77);
 			this.txtCustomerName.Name = "txtCustomerName";
 			this.txtCustomerName.Size = new System.Drawing.Size(395, 27);
@@ -129,6 +141,7 @@
 			// lblPhone
 			// 
 			this.lblPhone.AutoSize = true;
+			this.lblPhone.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblPhone.Location = new System.Drawing.Point(30, 120);
 			this.lblPhone.Name = "lblPhone";
 			this.lblPhone.Size = new System.Drawing.Size(53, 20);
@@ -137,6 +150,8 @@
 			// 
 			// txtPhone
 			// 
+			this.txtPhone.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.txtPhone.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtPhone.Location = new System.Drawing.Point(155, 117);
 			this.txtPhone.Name = "txtPhone";
 			this.txtPhone.Size = new System.Drawing.Size(395, 27);
@@ -145,6 +160,7 @@
 			// label1
 			// 
 			this.label1.AutoSize = true;
+			this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.label1.Location = new System.Drawing.Point(30, 204);
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(49, 20);
@@ -154,6 +170,7 @@
 			// lblAddress
 			// 
 			this.lblAddress.AutoSize = true;
+			this.lblAddress.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblAddress.Location = new System.Drawing.Point(30, 160);
 			this.lblAddress.Name = "lblAddress";
 			this.lblAddress.Size = new System.Drawing.Size(65, 20);
@@ -162,6 +179,8 @@
 			// 
 			// txtAddress
 			// 
+			this.txtAddress.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.txtAddress.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtAddress.Location = new System.Drawing.Point(155, 157);
 			this.txtAddress.Name = "txtAddress";
 			this.txtAddress.Size = new System.Drawing.Size(395, 27);
@@ -169,9 +188,12 @@
 			// 
 			// btnSave
 			// 
-			this.btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(204)))), ((int)(((byte)(113)))));
+			this.btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
+			this.btnSave.FlatAppearance.BorderSize = 0;
+			this.btnSave.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnSave.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnSave.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-			this.btnSave.ForeColor = System.Drawing.Color.White;
+			this.btnSave.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnSave.Location = new System.Drawing.Point(140, 272);
 			this.btnSave.Name = "btnSave";
 			this.btnSave.Size = new System.Drawing.Size(95, 30);
@@ -182,9 +204,12 @@
 			// 
 			// btnUpdate
 			// 
-			this.btnUpdate.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
+			this.btnUpdate.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
+			this.btnUpdate.FlatAppearance.BorderSize = 0;
+			this.btnUpdate.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnUpdate.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnUpdate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-			this.btnUpdate.ForeColor = System.Drawing.Color.White;
+			this.btnUpdate.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnUpdate.Location = new System.Drawing.Point(245, 272);
 			this.btnUpdate.Name = "btnUpdate";
 			this.btnUpdate.Size = new System.Drawing.Size(95, 30);
@@ -195,9 +220,12 @@
 			// 
 			// btnDelete
 			// 
-			this.btnDelete.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(76)))), ((int)(((byte)(60)))));
+			this.btnDelete.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
+			this.btnDelete.FlatAppearance.BorderSize = 0;
+			this.btnDelete.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnDelete.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnDelete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-			this.btnDelete.ForeColor = System.Drawing.Color.White;
+			this.btnDelete.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnDelete.Location = new System.Drawing.Point(350, 272);
 			this.btnDelete.Name = "btnDelete";
 			this.btnDelete.Size = new System.Drawing.Size(95, 30);
@@ -208,9 +236,12 @@
 			// 
 			// btnClear
 			// 
-			this.btnClear.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(149)))), ((int)(((byte)(165)))), ((int)(((byte)(166)))));
+			this.btnClear.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
+			this.btnClear.FlatAppearance.BorderSize = 0;
+			this.btnClear.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnClear.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnClear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-			this.btnClear.ForeColor = System.Drawing.Color.White;
+			this.btnClear.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnClear.Location = new System.Drawing.Point(455, 272);
 			this.btnClear.Name = "btnClear";
 			this.btnClear.Size = new System.Drawing.Size(95, 30);
@@ -221,10 +252,12 @@
 			// 
 			// grpSearch
 			// 
+			this.grpSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.grpSearch.Controls.Add(this.lblSearch);
 			this.grpSearch.Controls.Add(this.txtSearchPhone);
 			this.grpSearch.Controls.Add(this.btnGet);
 			this.grpSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
+			this.grpSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.grpSearch.Location = new System.Drawing.Point(30, 401);
 			this.grpSearch.Name = "grpSearch";
 			this.grpSearch.Size = new System.Drawing.Size(590, 90);
@@ -236,6 +269,7 @@
 			// 
 			this.lblSearch.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
 			this.lblSearch.AutoSize = true;
+			this.lblSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblSearch.Location = new System.Drawing.Point(30, 38);
 			this.lblSearch.Name = "lblSearch";
 			this.lblSearch.Size = new System.Drawing.Size(121, 20);
@@ -244,6 +278,8 @@
 			// 
 			// txtSearchPhone
 			// 
+			this.txtSearchPhone.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.txtSearchPhone.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtSearchPhone.Location = new System.Drawing.Point(180, 35);
 			this.txtSearchPhone.Name = "txtSearchPhone";
 			this.txtSearchPhone.Size = new System.Drawing.Size(265, 27);
@@ -251,9 +287,12 @@
 			// 
 			// btnGet
 			// 
-			this.btnGet.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(73)))), ((int)(((byte)(94)))));
+			this.btnGet.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
+			this.btnGet.FlatAppearance.BorderSize = 0;
+			this.btnGet.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnGet.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnGet.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-			this.btnGet.ForeColor = System.Drawing.Color.White;
+			this.btnGet.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnGet.Location = new System.Drawing.Point(455, 32);
 			this.btnGet.Name = "btnGet";
 			this.btnGet.Size = new System.Drawing.Size(95, 28);
@@ -266,11 +305,12 @@
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(246)))), ((int)(((byte)(250)))));
+			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.ClientSize = new System.Drawing.Size(664, 514);
 			this.Controls.Add(this.grpSearch);
 			this.Controls.Add(this.grpCustomerDetails);
 			this.Controls.Add(this.lblTitle);
+			this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.Name = "frmManageCustomer";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Manage Customers - Key Luxury";

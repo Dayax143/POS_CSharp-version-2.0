@@ -1,4 +1,5 @@
-﻿using System;
+﻿using key_luxery1;
+using System;
 using System.Data;
 using System.Data.SqlClient;
 using System.Drawing;
@@ -13,6 +14,8 @@ namespace key_luxery1
 		// Track state variables
 		private string currentInvoiceId = "";
 		private bool isSaleCompleted = false;
+
+		string username = Properties.Settings.Default.username;
 
 		// Found product cache
 		private string foundProductId = "";
@@ -59,7 +62,7 @@ namespace key_luxery1
 
 				// Insert a draft/unpaid placeholder record immediately into tblInvoice
 				string query = $"INSERT INTO tblInvoice (invoice_no, invoice_date, subtotal, discount,tax, grand_total, status,ref) " +
-							   $"VALUES ('{generatedInvoiceNo}', '{currentDate}', 0.00, 0.00, 0.00, 0.00, 'Draft')";
+							   $"VALUES ('{generatedInvoiceNo}', '{currentDate}', 0.00, 0.00, 0.00, 0.00, 'Draft','{username}')";
 				db.ExecuteQueries(query);
 
 				// Fetch the newly created database ID
@@ -621,7 +624,7 @@ namespace key_luxery1
 			{
 				//update the invoice into draft or canceled
 				string cancelInvoice = $"UPDATE tblInvoice SET " +
-										   $"status = 'Canceled' " +
+										   $"status = 'Canceled',last_updated='{DateTime.Now} '" +
 										   $"WHERE invoice_id = {currentInvoiceId}";
 				db.ExecuteQueries(cancelInvoice);
 				MessageBox.Show("Sale canceled. Draft invoice has been marked as Canceled.", "Canceled", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -708,12 +711,12 @@ namespace key_luxery1
 					totalProfit += lineProfit;
 
 					// Insert sale record
-					string insertsale = $"INSERT INTO tblSale (invoice_id, product_id, product_name, quantity, unit_price, total_price, date, deleted) " +
-										$"VALUES ({currentInvoiceId}, {productId}, '{product_name}', {qty}, {price}, {lineTotal}, '{saleDate}', 0)";
+					string insertsale = $"INSERT INTO tblSale (invoice_id, product_id, product_name, quantity, unit_price, total_price, date, deleted,ref) " +
+										$"VALUES ({currentInvoiceId}, {productId}, '{product_name}', {qty}, {price}, {lineTotal}, '{saleDate}', 0,'{username}')";
 					db.ExecuteQueries(insertsale);
 
 					// Deduct stock
-					string updateStock = $"UPDATE tblProduct SET quantity = quantity - {qty} WHERE product_id = {productId}";
+					string updateStock = $"UPDATE tblProduct SET quantity = quantity - {qty},ref='{username}',last_updated='{DateTime.Now}' WHERE product_id = {productId}";
 					db.ExecuteQueries(updateStock);
 				}
 
@@ -728,6 +731,8 @@ namespace key_luxery1
 				// 5. Update the Invoice with customer_id, tax, grand total, and profit
 				string updateInvoice = $"UPDATE tblInvoice SET " +
 									 $"invoice_date = '{saleDate}', " +
+									 $"ref = '{username}', " +
+									 $"last_updated = '{DateTime.Now}', " +
 									 $"subtotal = {subtotal}, " +
 									 $"tax = {taxAmount}, " +
 									 $"discount = {discount}, " +
@@ -740,12 +745,12 @@ namespace key_luxery1
 				db.ExecuteQueries(updateInvoice);
 
 				// 6. Insert Payment Record
-				string insertPayment = $"INSERT INTO tblPayment (invoice_id, amount_paid, payment_date, payment_method, deleted) " +
-									 $"VALUES ({currentInvoiceId}, {grandTotal}, '{saleDate}', '{paymentMethod}',0)";
+				string insertPayment = $"INSERT INTO tblPayment (invoice_id, amount_paid, payment_date, payment_method, deleted,ref) " +
+									 $"VALUES ({currentInvoiceId}, {grandTotal}, '{saleDate}', '{paymentMethod}',0,'{username}')";
 				db.ExecuteQueries(insertPayment);
 
-				string insertExpense = $"INSERT INTO tblExpenses (Category, Amount, ExpenseDate, Description, CreatedAt, Status, Deleted, invoice_id) " +
-					   $"VALUES ('Taxes & Insurance', {taxAmount}, GETDATE(), 'GST Tax payment', GETDATE(), 'Active', 0, {currentInvoiceId})";
+				string insertExpense = $"INSERT INTO tblExpenses (Category, Amount, ExpenseDate, Description, CreatedAt, Status, Deleted, invoice_id,ref) " +
+					   $"VALUES ('Taxes & Insurance', {taxAmount}, GETDATE(), 'GST Tax payment', GETDATE(), 'Active', 0, {currentInvoiceId},'{username}')";
 				db.ExecuteQueries(insertExpense);
 
 				isSaleCompleted = true;
@@ -761,7 +766,7 @@ namespace key_luxery1
 		{
 			RegisterCustomer();
 			completeSale();
-			this.Close();
+			Close();
 		}
 
 		private void printPreviewDialog1_Load(object sender, EventArgs e)
@@ -771,7 +776,6 @@ namespace key_luxery1
 		/// <summary>
 		/// 1. Searches for an existing customer by phone number and updates UI state dynamically.
 		/// </summary>
-		/// 
 		private void SearchCustomer(bool showMessages)
 		{
 			try
@@ -805,15 +809,10 @@ namespace key_luxery1
 				}
 				else
 				{
-					// Customer Not Found: Clear fields and switch button to "Register"
+					// Customer NOT Found: Clear fields and switch button to "Register"
 					txtcustomer_id.Clear();
 					txtCustomer_name.Clear();
 					btnFindCustomer.Text = "Register";
-
-					if (showMessages)
-					{
-						MessageBox.Show("No active customer found with that phone number. Enter their name and click 'Register'.", "Not Found", MessageBoxButtons.OK, MessageBoxIcon.Information);
-					}
 				}
 			}
 			catch (Exception ex)
@@ -824,6 +823,7 @@ namespace key_luxery1
 				}
 			}
 		}
+
 		private void LoadSearchedCustomer()
 		{
 			SearchCustomer(true);
@@ -848,23 +848,38 @@ namespace key_luxery1
 
 				if (string.IsNullOrEmpty(name))
 				{
-					MessageBox.Show("Please enter the customer name to register.", "Validation Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+					MessageBox.Show("Please enter the customer name.", "ValidationWarning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
 					txtCustomer_name.Focus();
 					return;
 				}
 
-				// Fixed phone quotation to ensure safe SQL insertion for numbers starting with 0 or symbols
-				string query = $"INSERT INTO tblCustomer (customer_phone, customer_name, deleted, status, date) VALUES ('{phone.Replace("'", "''")}', '{name.Replace("'", "''")}', 0, 'Active', GETDATE())";
-				db.ExecuteQueries(query);
+				// 1. Check if the customer already exists by phone number
+				string checkQuery = $"SELECT COUNT(1) FROM tblCustomer WHERE customer_phone = '{phone.Replace("'", "''")}'";
 
-				//MessageBox.Show("Customer registered successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+				// Note: Adjust this line based on how your `db` helper returns scalar values (e.g., db.ExecuteScalar)
+				int customerExists = Convert.ToInt32(db.ExecuteScalar(checkQuery));
 
-				// Automatically reload the newly registered customer and switch button back to "History"
+				if (customerExists > 0)
+				{
+					// Customer already exists: Skip registration, just proceed to save the sale
+					// MessageBox.Show("Existing customer found. Saving sale...", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
+				}
+				else
+				{
+					// Customer is new: Register them first
+					string insertQuery = $"INSERT INTO tblCustomer (customer_phone, customer_name, deleted, status, date, ref) VALUES ('{phone.Replace("'", "''")}', '{name.Replace("'", "''")}', 0, 'Active', GETDATE(), '{username}')";
+					db.ExecuteQueries(insertQuery);
+				}
+
+				// Automatically reload the customer data and switch button back to "History"
 				LoadSearchedCustomer();
+
+				// 2. NOW SAVE THE SALE (Call your sale saving logic here)
+				// SaveSaleToDatabase();
 			}
 			catch (Exception ex)
 			{
-				MessageBox.Show("Error registering customer: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+				MessageBox.Show("Error processing customer/sale: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
 			}
 		}
 
@@ -891,6 +906,11 @@ namespace key_luxery1
 				frmCustomerHistory historyForm = new frmCustomerHistory();
 				historyForm.CustomerName = txtCustomer_name.Text.Trim();
 				historyForm.ShowDialog();
+			}
+			else if (currentAction =="Register")
+			{
+				// Default action: Search
+				RegisterCustomer();
 			}
 			else
 			{

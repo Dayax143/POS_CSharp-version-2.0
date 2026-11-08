@@ -61,7 +61,6 @@
 			this.btnChangePassword = new System.Windows.Forms.Button();
 			this.btnInvoice = new System.Windows.Forms.Button();
 			this.lblRole = new System.Windows.Forms.Label();
-			this.uInvoice1 = new key_luxery1.uInvoice();
 			this.uCustomer1 = new key_luxery1.uCustomer();
 			this.uPayments1 = new key_luxery1.uPayments();
 			this.uSettings1 = new key_luxery1.uSettings();
@@ -70,6 +69,7 @@
 			this.uHome1 = new key_luxery1.uHome();
 			this.uSales1 = new key_luxery1.uSales();
 			this.uProducts1 = new key_luxery1.uProducts();
+			this.uInvoice1 = new key_luxery1.uInvoice();
 			this.pnlMainContent = new System.Windows.Forms.Panel();
 			this.PnlSidebar.SuspendLayout();
 			this.pnlTopNav.SuspendLayout();
@@ -78,13 +78,13 @@
 			// BtnSetting
 			// 
 			this.BtnSetting.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.BtnSetting.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.BtnSetting.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.BtnSetting.FlatAppearance.BorderSize = 0;
-			this.BtnSetting.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.BtnSetting.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.BtnSetting.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.BtnSetting.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.BtnSetting.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.BtnSetting.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.BtnSetting.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.BtnSetting.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.BtnSetting.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
 			this.BtnSetting.Location = new System.Drawing.Point(19, 304);
 			this.BtnSetting.Margin = new System.Windows.Forms.Padding(4);
@@ -110,13 +110,13 @@
 			// BtnAbout
 			// 
 			this.BtnAbout.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.BtnAbout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.BtnAbout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.BtnAbout.FlatAppearance.BorderSize = 0;
-			this.BtnAbout.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.BtnAbout.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.BtnAbout.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.BtnAbout.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.BtnAbout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.BtnAbout.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.BtnAbout.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.BtnAbout.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.BtnAbout.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
 			this.BtnAbout.Location = new System.Drawing.Point(678, 43);
 			this.BtnAbout.Margin = new System.Windows.Forms.Padding(4);
@@ -141,13 +141,13 @@
 			// BtnUsers
 			// 
 			this.BtnUsers.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.BtnUsers.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.BtnUsers.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.BtnUsers.FlatAppearance.BorderSize = 0;
-			this.BtnUsers.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.BtnUsers.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.BtnUsers.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.BtnUsers.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.BtnUsers.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.BtnUsers.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.BtnUsers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.BtnUsers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.BtnUsers.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
 			this.BtnUsers.Location = new System.Drawing.Point(17, 358);
 			this.BtnUsers.Margin = new System.Windows.Forms.Padding(4);
@@ -173,13 +173,13 @@
 			// BtnDashboard
 			// 
 			this.BtnDashboard.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.BtnDashboard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.BtnDashboard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.BtnDashboard.FlatAppearance.BorderSize = 0;
-			this.BtnDashboard.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.BtnDashboard.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.BtnDashboard.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.BtnDashboard.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.BtnDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.BtnDashboard.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.BtnDashboard.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.BtnDashboard.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.BtnDashboard.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
 			this.BtnDashboard.Location = new System.Drawing.Point(19, 10);
 			this.BtnDashboard.Margin = new System.Windows.Forms.Padding(4);
@@ -203,7 +203,7 @@
 			// 
 			// PnlSidebar
 			// 
-			this.PnlSidebar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.PnlSidebar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.PnlSidebar.Controls.Add(this.btnExpense);
 			this.PnlSidebar.Controls.Add(this.pnlExpense);
 			this.PnlSidebar.Controls.Add(this.pnlCustomer);
@@ -221,7 +221,7 @@
 			this.PnlSidebar.Controls.Add(this.BtnDashboard);
 			this.PnlSidebar.Controls.Add(this.PnlDashboard);
 			this.PnlSidebar.Dock = System.Windows.Forms.DockStyle.Left;
-			this.PnlSidebar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.PnlSidebar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.PnlSidebar.Location = new System.Drawing.Point(0, 100);
 			this.PnlSidebar.Margin = new System.Windows.Forms.Padding(4);
 			this.PnlSidebar.Name = "PnlSidebar";
@@ -231,13 +231,13 @@
 			// btnExpense
 			// 
 			this.btnExpense.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.btnExpense.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.btnExpense.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.btnExpense.FlatAppearance.BorderSize = 0;
-			this.btnExpense.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.btnExpense.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.btnExpense.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.btnExpense.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.btnExpense.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnExpense.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.btnExpense.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.btnExpense.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnExpense.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
 			this.btnExpense.Location = new System.Drawing.Point(18, 206);
 			this.btnExpense.Margin = new System.Windows.Forms.Padding(4);
@@ -296,13 +296,13 @@
 			// btnReport
 			// 
 			this.btnReport.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.btnReport.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.btnReport.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.btnReport.FlatAppearance.BorderSize = 0;
-			this.btnReport.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.btnReport.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.btnReport.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.btnReport.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.btnReport.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnReport.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.btnReport.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.btnReport.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnReport.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
 			this.btnReport.Location = new System.Drawing.Point(19, 255);
 			this.btnReport.Margin = new System.Windows.Forms.Padding(4);
@@ -328,13 +328,13 @@
 			// btnProducts
 			// 
 			this.btnProducts.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.btnProducts.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.btnProducts.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.btnProducts.FlatAppearance.BorderSize = 0;
-			this.btnProducts.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.btnProducts.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.btnProducts.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.btnProducts.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.btnProducts.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnProducts.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.btnProducts.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.btnProducts.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnProducts.Location = new System.Drawing.Point(18, 108);
 			this.btnProducts.Margin = new System.Windows.Forms.Padding(4);
 			this.btnProducts.Name = "btnProducts";
@@ -348,13 +348,13 @@
 			// btnCustomer
 			// 
 			this.btnCustomer.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.btnCustomer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.btnCustomer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.btnCustomer.FlatAppearance.BorderSize = 0;
-			this.btnCustomer.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.btnCustomer.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.btnCustomer.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.btnCustomer.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.btnCustomer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnCustomer.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.btnCustomer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.btnCustomer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnCustomer.Location = new System.Drawing.Point(22, 59);
 			this.btnCustomer.Margin = new System.Windows.Forms.Padding(4);
 			this.btnCustomer.Name = "btnCustomer";
@@ -368,13 +368,13 @@
 			// btnPayments
 			// 
 			this.btnPayments.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.btnPayments.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.btnPayments.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.btnPayments.FlatAppearance.BorderSize = 0;
-			this.btnPayments.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.btnPayments.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.btnPayments.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.btnPayments.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.btnPayments.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnPayments.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.btnPayments.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.btnPayments.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnPayments.Location = new System.Drawing.Point(19, 157);
 			this.btnPayments.Margin = new System.Windows.Forms.Padding(4);
 			this.btnPayments.Name = "btnPayments";
@@ -387,13 +387,13 @@
 			// 
 			// BtnSidebar
 			// 
-			this.BtnSidebar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.BtnSidebar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.BtnSidebar.FlatAppearance.BorderSize = 0;
-			this.BtnSidebar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.BtnSidebar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.BtnSidebar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.BtnSidebar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.BtnSidebar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.BtnSidebar.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-			this.BtnSidebar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.BtnSidebar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.BtnSidebar.Location = new System.Drawing.Point(10, 10);
 			this.BtnSidebar.Margin = new System.Windows.Forms.Padding(4);
 			this.BtnSidebar.Name = "BtnSidebar";
@@ -417,13 +417,13 @@
 			// btnLogout
 			// 
 			this.btnLogout.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-			this.btnLogout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.btnLogout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.btnLogout.FlatAppearance.BorderSize = 0;
-			this.btnLogout.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.btnLogout.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.btnLogout.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.btnLogout.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.btnLogout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnLogout.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-			this.btnLogout.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.btnLogout.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnLogout.Location = new System.Drawing.Point(1170, 15);
 			this.btnLogout.Margin = new System.Windows.Forms.Padding(4);
 			this.btnLogout.Name = "btnLogout";
@@ -486,13 +486,13 @@
 			// btnSales
 			// 
 			this.btnSales.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.btnSales.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.btnSales.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.btnSales.FlatAppearance.BorderSize = 0;
-			this.btnSales.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.btnSales.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.btnSales.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.btnSales.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.btnSales.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnSales.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.btnSales.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.btnSales.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnSales.Location = new System.Drawing.Point(422, 43);
 			this.btnSales.Margin = new System.Windows.Forms.Padding(4);
 			this.btnSales.Name = "btnSales";
@@ -504,7 +504,7 @@
 			// 
 			// pnlTopNav
 			// 
-			this.pnlTopNav.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.pnlTopNav.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.pnlTopNav.Controls.Add(this.BtnSidebar);
 			this.pnlTopNav.Controls.Add(this.pnlInvoice);
 			this.pnlTopNav.Controls.Add(this.pnlSale);
@@ -520,7 +520,7 @@
 			this.pnlTopNav.Controls.Add(this.PnlAbout);
 			this.pnlTopNav.Controls.Add(this.btnSales);
 			this.pnlTopNav.Dock = System.Windows.Forms.DockStyle.Top;
-			this.pnlTopNav.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.pnlTopNav.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.pnlTopNav.Location = new System.Drawing.Point(0, 0);
 			this.pnlTopNav.Margin = new System.Windows.Forms.Padding(4);
 			this.pnlTopNav.Name = "pnlTopNav";
@@ -541,13 +541,13 @@
 			// btnChangePassword
 			// 
 			this.btnChangePassword.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-			this.btnChangePassword.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.btnChangePassword.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.btnChangePassword.FlatAppearance.BorderSize = 0;
-			this.btnChangePassword.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.btnChangePassword.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.btnChangePassword.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.btnChangePassword.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.btnChangePassword.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnChangePassword.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-			this.btnChangePassword.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.btnChangePassword.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnChangePassword.Location = new System.Drawing.Point(959, 15);
 			this.btnChangePassword.Margin = new System.Windows.Forms.Padding(4);
 			this.btnChangePassword.Name = "btnChangePassword";
@@ -560,13 +560,13 @@
 			// btnInvoice
 			// 
 			this.btnInvoice.Anchor = System.Windows.Forms.AnchorStyles.Top;
-			this.btnInvoice.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.btnInvoice.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.btnInvoice.FlatAppearance.BorderSize = 0;
-			this.btnInvoice.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(104)))), ((int)(((byte)(58)))));
-			this.btnInvoice.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(95)))), ((int)(((byte)(78)))), ((int)(((byte)(24)))));
+			this.btnInvoice.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(143)))), ((int)(((byte)(103)))));
+			this.btnInvoice.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(124)))), ((int)(((byte)(77)))));
 			this.btnInvoice.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnInvoice.Font = new System.Drawing.Font("Segoe UI", 11F);
-			this.btnInvoice.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.btnInvoice.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnInvoice.Location = new System.Drawing.Point(550, 43);
 			this.btnInvoice.Margin = new System.Windows.Forms.Padding(4);
 			this.btnInvoice.Name = "btnInvoice";
@@ -589,22 +589,11 @@
 			this.lblRole.Text = "Role";
 			this.lblRole.Visible = false;
 			// 
-			// uInvoice1
-			// 
-			this.uInvoice1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(18)))), ((int)(((byte)(18)))));
-			this.uInvoice1.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.uInvoice1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(230)))), ((int)(((byte)(200)))));
-			this.uInvoice1.Location = new System.Drawing.Point(203, 100);
-			this.uInvoice1.Name = "uInvoice1";
-			this.uInvoice1.Size = new System.Drawing.Size(1090, 694);
-			this.uInvoice1.TabIndex = 5;
-			this.uInvoice1.UserRole = "";
-			// 
 			// uCustomer1
 			// 
-			this.uCustomer1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(18)))), ((int)(((byte)(18)))));
+			this.uCustomer1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.uCustomer1.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.uCustomer1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(230)))), ((int)(((byte)(200)))));
+			this.uCustomer1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.uCustomer1.Location = new System.Drawing.Point(203, 100);
 			this.uCustomer1.Name = "uCustomer1";
 			this.uCustomer1.Size = new System.Drawing.Size(1090, 694);
@@ -612,9 +601,9 @@
 			// 
 			// uPayments1
 			// 
-			this.uPayments1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(18)))), ((int)(((byte)(18)))));
+			this.uPayments1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.uPayments1.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.uPayments1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(230)))), ((int)(((byte)(200)))));
+			this.uPayments1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.uPayments1.Location = new System.Drawing.Point(203, 100);
 			this.uPayments1.Name = "uPayments1";
 			this.uPayments1.Size = new System.Drawing.Size(1090, 694);
@@ -622,9 +611,9 @@
 			// 
 			// uSettings1
 			// 
-			this.uSettings1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(18)))), ((int)(((byte)(18)))));
+			this.uSettings1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.uSettings1.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.uSettings1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(230)))), ((int)(((byte)(200)))));
+			this.uSettings1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.uSettings1.Location = new System.Drawing.Point(203, 100);
 			this.uSettings1.Name = "uSettings1";
 			this.uSettings1.Size = new System.Drawing.Size(1090, 694);
@@ -632,9 +621,9 @@
 			// 
 			// uAbout1
 			// 
-			this.uAbout1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(18)))), ((int)(((byte)(18)))));
+			this.uAbout1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.uAbout1.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.uAbout1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(230)))), ((int)(((byte)(200)))));
+			this.uAbout1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.uAbout1.Location = new System.Drawing.Point(203, 100);
 			this.uAbout1.Name = "uAbout1";
 			this.uAbout1.Size = new System.Drawing.Size(1090, 694);
@@ -642,9 +631,9 @@
 			// 
 			// uManageUsers1
 			// 
-			this.uManageUsers1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(18)))), ((int)(((byte)(18)))));
+			this.uManageUsers1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.uManageUsers1.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.uManageUsers1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(230)))), ((int)(((byte)(200)))));
+			this.uManageUsers1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.uManageUsers1.Location = new System.Drawing.Point(203, 100);
 			this.uManageUsers1.Name = "uManageUsers1";
 			this.uManageUsers1.Size = new System.Drawing.Size(1090, 694);
@@ -662,9 +651,9 @@
 			// 
 			// uSales1
 			// 
-			this.uSales1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(18)))), ((int)(((byte)(18)))));
+			this.uSales1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.uSales1.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.uSales1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(230)))), ((int)(((byte)(200)))));
+			this.uSales1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.uSales1.Location = new System.Drawing.Point(203, 100);
 			this.uSales1.Margin = new System.Windows.Forms.Padding(4);
 			this.uSales1.Name = "uSales1";
@@ -673,19 +662,30 @@
 			// 
 			// uProducts1
 			// 
-			this.uProducts1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(18)))), ((int)(((byte)(18)))));
+			this.uProducts1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.uProducts1.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.uProducts1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(230)))), ((int)(((byte)(200)))));
+			this.uProducts1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.uProducts1.Location = new System.Drawing.Point(203, 100);
 			this.uProducts1.Name = "uProducts1";
 			this.uProducts1.Size = new System.Drawing.Size(1090, 694);
 			this.uProducts1.TabIndex = 16;
 			// 
+			// uInvoice1
+			// 
+			this.uInvoice1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
+			this.uInvoice1.Dock = System.Windows.Forms.DockStyle.Fill;
+			this.uInvoice1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
+			this.uInvoice1.Location = new System.Drawing.Point(203, 100);
+			this.uInvoice1.Name = "uInvoice1";
+			this.uInvoice1.Size = new System.Drawing.Size(1090, 694);
+			this.uInvoice1.TabIndex = 5;
+			this.uInvoice1.UserRole = "";
+			// 
 			// pnlMainContent
 			// 
-			this.pnlMainContent.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+			this.pnlMainContent.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
 			this.pnlMainContent.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.pnlMainContent.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(212)))), ((int)(((byte)(175)))), ((int)(((byte)(55)))));
+			this.pnlMainContent.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.pnlMainContent.Location = new System.Drawing.Point(203, 100);
 			this.pnlMainContent.Name = "pnlMainContent";
 			this.pnlMainContent.Size = new System.Drawing.Size(1090, 694);
@@ -695,7 +695,7 @@
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(18)))), ((int)(((byte)(18)))));
+			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.ClientSize = new System.Drawing.Size(1293, 794);
 			this.Controls.Add(this.pnlMainContent);
 			this.Controls.Add(this.uInvoice1);
@@ -708,7 +708,7 @@
 			this.Controls.Add(this.uProducts1);
 			this.Controls.Add(this.PnlSidebar);
 			this.Controls.Add(this.pnlTopNav);
-			this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(230)))), ((int)(((byte)(200)))));
+			this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "frmDashboard";
@@ -759,7 +759,6 @@
 		private System.Windows.Forms.Panel pnlInvoice;
 		private System.Windows.Forms.Button btnInvoice;
 		private uCustomer uCustomer1;
-		private uInvoice uInvoice1;
 		private System.Windows.Forms.Panel pnlCustomer;
 		private System.Windows.Forms.Button btnCustomer;
 		public System.Windows.Forms.Button btnExpense;
@@ -767,6 +766,7 @@
 		public uHome uHome1;
 		public System.Windows.Forms.Label lblRole;
 		private System.Windows.Forms.Button btnChangePassword;
+		private uInvoice uInvoice1;
 		private System.Windows.Forms.Panel pnlMainContent;
 	}
 }

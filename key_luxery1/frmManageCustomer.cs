@@ -13,6 +13,8 @@ namespace key_luxery1
 	public partial class frmManageCustomer : Form
 	{
 		sharedClass db = new sharedClass();
+
+		string username = Properties.Settings.Default.username; // Assuming you have a setting for the username
 		public frmManageCustomer()
 		{
 			InitializeComponent();
@@ -44,8 +46,8 @@ namespace key_luxery1
 					? "NULL"
 					: $"'{txtAddress.Text.Trim().Replace("'", "''")}'";
 
-				string query = $"INSERT INTO tblCustomer (customer_name, customer_phone, customer_address, status, date, deleted) " +
-							   $"VALUES ({nameValue}, {phoneValue}, {addressValue}, 'Start', '{formattedDate}', 0)";
+				string query = $"INSERT INTO tblCustomer (customer_name, customer_phone, customer_address, status, date, deleted,ref) " +
+							   $"VALUES ({nameValue}, {phoneValue}, {addressValue}, 'Start', '{formattedDate}', 0,'{username}')";
 
 				db.ExecuteQueries(query);
 				MessageBox.Show("Customer saved successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -69,8 +71,10 @@ namespace key_luxery1
 				string query = $"UPDATE tblCustomer SET " +
 							   $"customer_name = '{txtCustomerName.Text.Trim()}', " +
 							   $"customer_phone = {txtPhone.Text.Trim()}, " +
+							   $"last_updated = '{DateTime.Now}', " +
 							   $"customer_address = '{txtAddress.Text.Trim()}', " +
-							   $"status = '{cmbstatus.Text.Trim()}' " +
+							   $"status = '{cmbstatus.Text.Trim()}', " +
+							   $"ref = '{username}' " +
 							   $"WHERE customer_id = {txtCustomerID.Text}";
 
 				db.ExecuteQueries(query);
@@ -124,7 +128,7 @@ namespace key_luxery1
 
 				if (dialogResult == DialogResult.Yes)
 				{
-					string updateQuery = $"UPDATE tblCustomer SET deleted = 1 WHERE customer_id = {customerId}";
+					string updateQuery = $"UPDATE tblCustomer SET deleted = 1, ref ='{username}', last_updated='{DateTime.Now}' WHERE customer_id = {customerId}";
 					db.ExecuteQueries(updateQuery);
 					MessageBox.Show("Customer deleted successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
 

@@ -7,7 +7,7 @@ namespace key_luxery1
 	public partial class frmManageProduct : Form
 	{
 		private sharedClass db = new sharedClass();
-
+		string username = Properties.Settings.Default.username;
 		public frmManageProduct()
 		{
 			InitializeComponent();
@@ -33,7 +33,7 @@ namespace key_luxery1
 				string price = string.IsNullOrWhiteSpace(txtPrice.Text) ? "0" : txtPrice.Text.Trim();
 
 				// Construct the SQL query for your SharedClass ExecuteQueries method
-				string query = $@"INSERT INTO tblProduct (Product_Name, Category, quantity, UnitCost, Price, date, barcode, deleted) 
+				string query = $@"INSERT INTO tblProduct (Product_Name, Category, quantity, UnitCost, Price, date, barcode, deleted,ref) 
                      VALUES ('{txtProductName.Text.Trim().Replace("'", "''")}', 
                              {categoryValue}, 
                              {quantity}, 
@@ -41,7 +41,7 @@ namespace key_luxery1
                              {price}, 
                              '{DateTime.Now:yyyy-MM-dd HH:mm:ss}', 
                              {barcodeValue}, 
-                             0)";
+                             0,'{username}')";
 
 				// Execute via your SharedClass instance
 				db.ExecuteQueries(query);

@@ -28,8 +28,10 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-			System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+			System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle33 = new System.Windows.Forms.DataGridViewCellStyle();
+			System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle34 = new System.Windows.Forms.DataGridViewCellStyle();
+			System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle35 = new System.Windows.Forms.DataGridViewCellStyle();
+			System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle36 = new System.Windows.Forms.DataGridViewCellStyle();
 			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmManageSale));
 			this.lblTitle = new System.Windows.Forms.Label();
 			this.grpCustomerInfo = new System.Windows.Forms.GroupBox();
@@ -88,7 +90,7 @@
 			// 
 			this.lblTitle.AutoSize = true;
 			this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
-			this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
+			this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblTitle.Location = new System.Drawing.Point(25, 15);
 			this.lblTitle.Name = "lblTitle";
 			this.lblTitle.Size = new System.Drawing.Size(327, 41);
@@ -97,6 +99,7 @@
 			// 
 			// grpCustomerInfo
 			// 
+			this.grpCustomerInfo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.grpCustomerInfo.Controls.Add(this.lblCustomerPhoneSearch);
 			this.grpCustomerInfo.Controls.Add(this.txtSearchCustomerPhone);
 			this.grpCustomerInfo.Controls.Add(this.btnFindCustomer);
@@ -109,6 +112,7 @@
 			this.grpCustomerInfo.Controls.Add(this.lblSaleDate);
 			this.grpCustomerInfo.Controls.Add(this.dtpSaleDate);
 			this.grpCustomerInfo.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+			this.grpCustomerInfo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.grpCustomerInfo.Location = new System.Drawing.Point(25, 65);
 			this.grpCustomerInfo.Name = "grpCustomerInfo";
 			this.grpCustomerInfo.Size = new System.Drawing.Size(430, 240);
@@ -120,6 +124,7 @@
 			// 
 			this.lblCustomerPhoneSearch.AutoSize = true;
 			this.lblCustomerPhoneSearch.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.lblCustomerPhoneSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblCustomerPhoneSearch.Location = new System.Drawing.Point(20, 32);
 			this.lblCustomerPhoneSearch.Name = "lblCustomerPhoneSearch";
 			this.lblCustomerPhoneSearch.Size = new System.Drawing.Size(99, 21);
@@ -128,7 +133,9 @@
 			// 
 			// txtSearchCustomerPhone
 			// 
+			this.txtSearchCustomerPhone.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.txtSearchCustomerPhone.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.txtSearchCustomerPhone.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtSearchCustomerPhone.Location = new System.Drawing.Point(145, 29);
 			this.txtSearchCustomerPhone.Name = "txtSearchCustomerPhone";
 			this.txtSearchCustomerPhone.Size = new System.Drawing.Size(150, 29);
@@ -137,11 +144,13 @@
 			// 
 			// btnFindCustomer
 			// 
-			this.btnFindCustomer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(128)))), ((int)(((byte)(185)))));
+			this.btnFindCustomer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
 			this.btnFindCustomer.FlatAppearance.BorderSize = 0;
+			this.btnFindCustomer.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnFindCustomer.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnFindCustomer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnFindCustomer.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-			this.btnFindCustomer.ForeColor = System.Drawing.Color.White;
+			this.btnFindCustomer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnFindCustomer.Location = new System.Drawing.Point(301, 29);
 			this.btnFindCustomer.Name = "btnFindCustomer";
 			this.btnFindCustomer.Size = new System.Drawing.Size(99, 29);
@@ -154,6 +163,7 @@
 			// 
 			this.lblInvoiceId.AutoSize = true;
 			this.lblInvoiceId.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.lblInvoiceId.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblInvoiceId.Location = new System.Drawing.Point(20, 153);
 			this.lblInvoiceId.Name = "lblInvoiceId";
 			this.lblInvoiceId.Size = new System.Drawing.Size(85, 21);
@@ -162,8 +172,10 @@
 			// 
 			// txtInvoiceId
 			// 
+			this.txtInvoiceId.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.txtInvoiceId.Enabled = false;
 			this.txtInvoiceId.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.txtInvoiceId.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtInvoiceId.Location = new System.Drawing.Point(145, 150);
 			this.txtInvoiceId.Name = "txtInvoiceId";
 			this.txtInvoiceId.Size = new System.Drawing.Size(255, 29);
@@ -173,6 +185,7 @@
 			// 
 			this.lblInvoiceNo.AutoSize = true;
 			this.lblInvoiceNo.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.lblInvoiceNo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblInvoiceNo.Location = new System.Drawing.Point(20, 110);
 			this.lblInvoiceNo.Name = "lblInvoiceNo";
 			this.lblInvoiceNo.Size = new System.Drawing.Size(91, 21);
@@ -181,8 +194,10 @@
 			// 
 			// txtInvoiceNo
 			// 
+			this.txtInvoiceNo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.txtInvoiceNo.Enabled = false;
 			this.txtInvoiceNo.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.txtInvoiceNo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtInvoiceNo.Location = new System.Drawing.Point(145, 107);
 			this.txtInvoiceNo.Name = "txtInvoiceNo";
 			this.txtInvoiceNo.Size = new System.Drawing.Size(255, 29);
@@ -190,7 +205,9 @@
 			// 
 			// txtCustomer_name
 			// 
+			this.txtCustomer_name.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.txtCustomer_name.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.txtCustomer_name.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtCustomer_name.Location = new System.Drawing.Point(145, 64);
 			this.txtCustomer_name.Name = "txtCustomer_name";
 			this.txtCustomer_name.Size = new System.Drawing.Size(255, 29);
@@ -201,6 +218,7 @@
 			// 
 			this.lblCustomer.AutoSize = true;
 			this.lblCustomer.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.lblCustomer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblCustomer.Location = new System.Drawing.Point(20, 67);
 			this.lblCustomer.Name = "lblCustomer";
 			this.lblCustomer.Size = new System.Drawing.Size(86, 21);
@@ -211,6 +229,7 @@
 			// 
 			this.lblSaleDate.AutoSize = true;
 			this.lblSaleDate.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.lblSaleDate.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblSaleDate.Location = new System.Drawing.Point(20, 188);
 			this.lblSaleDate.Name = "lblSaleDate";
 			this.lblSaleDate.Size = new System.Drawing.Size(82, 21);
@@ -219,6 +238,10 @@
 			// 
 			// dtpSaleDate
 			// 
+			this.dtpSaleDate.CalendarForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
+			this.dtpSaleDate.CalendarMonthBackground = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.dtpSaleDate.CalendarTitleBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
+			this.dtpSaleDate.CalendarTitleForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.dtpSaleDate.Font = new System.Drawing.Font("Segoe UI", 9.5F);
 			this.dtpSaleDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
 			this.dtpSaleDate.Location = new System.Drawing.Point(145, 185);
@@ -228,6 +251,7 @@
 			// 
 			// grpItemSelection
 			// 
+			this.grpItemSelection.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.grpItemSelection.Controls.Add(this.lblProduct);
 			this.grpItemSelection.Controls.Add(this.txtSearchProduct);
 			this.grpItemSelection.Controls.Add(this.btnFindProduct);
@@ -235,6 +259,7 @@
 			this.grpItemSelection.Controls.Add(this.txtQuantity);
 			this.grpItemSelection.Controls.Add(this.btnAddItem);
 			this.grpItemSelection.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+			this.grpItemSelection.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.grpItemSelection.Location = new System.Drawing.Point(25, 315);
 			this.grpItemSelection.Name = "grpItemSelection";
 			this.grpItemSelection.Size = new System.Drawing.Size(430, 120);
@@ -246,6 +271,7 @@
 			// 
 			this.lblProduct.AutoSize = true;
 			this.lblProduct.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.lblProduct.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblProduct.Location = new System.Drawing.Point(20, 32);
 			this.lblProduct.Name = "lblProduct";
 			this.lblProduct.Size = new System.Drawing.Size(71, 21);
@@ -254,7 +280,9 @@
 			// 
 			// txtSearchProduct
 			// 
+			this.txtSearchProduct.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.txtSearchProduct.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.txtSearchProduct.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtSearchProduct.Location = new System.Drawing.Point(145, 29);
 			this.txtSearchProduct.Name = "txtSearchProduct";
 			this.txtSearchProduct.Size = new System.Drawing.Size(150, 29);
@@ -262,11 +290,13 @@
 			// 
 			// btnFindProduct
 			// 
-			this.btnFindProduct.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(128)))), ((int)(((byte)(185)))));
+			this.btnFindProduct.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
 			this.btnFindProduct.FlatAppearance.BorderSize = 0;
+			this.btnFindProduct.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnFindProduct.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnFindProduct.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnFindProduct.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-			this.btnFindProduct.ForeColor = System.Drawing.Color.White;
+			this.btnFindProduct.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnFindProduct.Location = new System.Drawing.Point(301, 29);
 			this.btnFindProduct.Name = "btnFindProduct";
 			this.btnFindProduct.Size = new System.Drawing.Size(99, 29);
@@ -279,6 +309,7 @@
 			// 
 			this.lblQty.AutoSize = true;
 			this.lblQty.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.lblQty.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblQty.Location = new System.Drawing.Point(20, 72);
 			this.lblQty.Name = "lblQty";
 			this.lblQty.Size = new System.Drawing.Size(77, 21);
@@ -287,7 +318,9 @@
 			// 
 			// txtQuantity
 			// 
+			this.txtQuantity.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.txtQuantity.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.txtQuantity.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtQuantity.Location = new System.Drawing.Point(145, 69);
 			this.txtQuantity.Name = "txtQuantity";
 			this.txtQuantity.Size = new System.Drawing.Size(90, 29);
@@ -296,11 +329,13 @@
 			// 
 			// btnAddItem
 			// 
-			this.btnAddItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(204)))), ((int)(((byte)(113)))));
+			this.btnAddItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
 			this.btnAddItem.FlatAppearance.BorderSize = 0;
+			this.btnAddItem.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnAddItem.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnAddItem.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnAddItem.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-			this.btnAddItem.ForeColor = System.Drawing.Color.White;
+			this.btnAddItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnAddItem.Location = new System.Drawing.Point(241, 67);
 			this.btnAddItem.Name = "btnAddItem";
 			this.btnAddItem.Size = new System.Drawing.Size(159, 32);
@@ -312,19 +347,24 @@
 			// dgvCart
 			// 
 			this.dgvCart.AllowUserToAddRows = false;
+			dataGridViewCellStyle33.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(245)))), ((int)(((byte)(244)))));
+			dataGridViewCellStyle33.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
+			dataGridViewCellStyle33.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
+			dataGridViewCellStyle33.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.dgvCart.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle33;
 			this.dgvCart.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-			this.dgvCart.BackgroundColor = System.Drawing.Color.White;
+			this.dgvCart.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.dgvCart.BorderStyle = System.Windows.Forms.BorderStyle.None;
 			this.dgvCart.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
 			this.dgvCart.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-			dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-			dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(73)))), ((int)(((byte)(94)))));
-			dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-			dataGridViewCellStyle1.ForeColor = System.Drawing.Color.White;
-			dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(73)))), ((int)(((byte)(94)))));
-			dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-			dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-			this.dgvCart.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+			dataGridViewCellStyle34.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+			dataGridViewCellStyle34.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
+			dataGridViewCellStyle34.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+			dataGridViewCellStyle34.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			dataGridViewCellStyle34.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(84)))), ((int)(((byte)(62)))));
+			dataGridViewCellStyle34.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			dataGridViewCellStyle34.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+			this.dgvCart.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle34;
 			this.dgvCart.ColumnHeadersHeight = 35;
 			this.dgvCart.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.colProductID,
@@ -332,18 +372,27 @@
             this.colPrice,
             this.colQuantity,
             this.colSubtotal});
-			dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-			dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Window;
-			dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-			dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
-			dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
-			dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-			dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-			this.dgvCart.DefaultCellStyle = dataGridViewCellStyle2;
+			dataGridViewCellStyle35.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+			dataGridViewCellStyle35.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			dataGridViewCellStyle35.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			dataGridViewCellStyle35.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
+			dataGridViewCellStyle35.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
+			dataGridViewCellStyle35.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			dataGridViewCellStyle35.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+			this.dgvCart.DefaultCellStyle = dataGridViewCellStyle35;
 			this.dgvCart.EnableHeadersVisualStyles = false;
+			this.dgvCart.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(225)))), ((int)(((byte)(223)))));
 			this.dgvCart.Location = new System.Drawing.Point(475, 80);
 			this.dgvCart.Name = "dgvCart";
 			this.dgvCart.ReadOnly = true;
+			dataGridViewCellStyle36.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+			dataGridViewCellStyle36.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(236)))), ((int)(((byte)(239)))), ((int)(((byte)(238)))));
+			dataGridViewCellStyle36.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			dataGridViewCellStyle36.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
+			dataGridViewCellStyle36.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
+			dataGridViewCellStyle36.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			dataGridViewCellStyle36.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+			this.dgvCart.RowHeadersDefaultCellStyle = dataGridViewCellStyle36;
 			this.dgvCart.RowHeadersVisible = false;
 			this.dgvCart.RowHeadersWidth = 51;
 			this.dgvCart.RowTemplate.Height = 30;
@@ -389,6 +438,7 @@
 			// 
 			// grpSummary
 			// 
+			this.grpSummary.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.grpSummary.Controls.Add(this.lblTax);
 			this.grpSummary.Controls.Add(this.txtTax);
 			this.grpSummary.Controls.Add(this.lblDiscount);
@@ -398,6 +448,7 @@
 			this.grpSummary.Controls.Add(this.lblGrandTotalTitle);
 			this.grpSummary.Controls.Add(this.lblGrandTotalValue);
 			this.grpSummary.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+			this.grpSummary.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.grpSummary.Location = new System.Drawing.Point(25, 442);
 			this.grpSummary.Name = "grpSummary";
 			this.grpSummary.Size = new System.Drawing.Size(430, 195);
@@ -409,6 +460,7 @@
 			// 
 			this.lblTax.AutoSize = true;
 			this.lblTax.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.lblTax.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblTax.Location = new System.Drawing.Point(20, 32);
 			this.lblTax.Name = "lblTax";
 			this.lblTax.Size = new System.Drawing.Size(38, 21);
@@ -417,7 +469,9 @@
 			// 
 			// txtTax
 			// 
+			this.txtTax.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.txtTax.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.txtTax.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtTax.Location = new System.Drawing.Point(151, 29);
 			this.txtTax.Name = "txtTax";
 			this.txtTax.ReadOnly = true;
@@ -430,6 +484,7 @@
 			// 
 			this.lblDiscount.AutoSize = true;
 			this.lblDiscount.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.lblDiscount.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblDiscount.Location = new System.Drawing.Point(20, 70);
 			this.lblDiscount.Name = "lblDiscount";
 			this.lblDiscount.Size = new System.Drawing.Size(78, 21);
@@ -438,7 +493,9 @@
 			// 
 			// txtDiscount
 			// 
+			this.txtDiscount.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.txtDiscount.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.txtDiscount.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtDiscount.Location = new System.Drawing.Point(151, 67);
 			this.txtDiscount.Name = "txtDiscount";
 			this.txtDiscount.Size = new System.Drawing.Size(249, 29);
@@ -450,6 +507,7 @@
 			// 
 			this.lblPaymentMethod.AutoSize = true;
 			this.lblPaymentMethod.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.lblPaymentMethod.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblPaymentMethod.Location = new System.Drawing.Point(20, 108);
 			this.lblPaymentMethod.Name = "lblPaymentMethod";
 			this.lblPaymentMethod.Size = new System.Drawing.Size(113, 21);
@@ -458,7 +516,10 @@
 			// 
 			// cmbPaymentMethod
 			// 
+			this.cmbPaymentMethod.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.cmbPaymentMethod.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.cmbPaymentMethod.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.cmbPaymentMethod.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.cmbPaymentMethod.FormattingEnabled = true;
 			this.cmbPaymentMethod.Items.AddRange(new object[] {
             "Zaad",
@@ -475,7 +536,7 @@
 			// 
 			this.lblGrandTotalTitle.AutoSize = true;
 			this.lblGrandTotalTitle.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
-			this.lblGrandTotalTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
+			this.lblGrandTotalTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblGrandTotalTitle.Location = new System.Drawing.Point(20, 150);
 			this.lblGrandTotalTitle.Name = "lblGrandTotalTitle";
 			this.lblGrandTotalTitle.Size = new System.Drawing.Size(126, 25);
@@ -495,11 +556,13 @@
 			// 
 			// btnClearCart
 			// 
-			this.btnClearCart.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(127)))), ((int)(((byte)(140)))), ((int)(((byte)(141)))));
+			this.btnClearCart.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
 			this.btnClearCart.FlatAppearance.BorderSize = 0;
+			this.btnClearCart.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnClearCart.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnClearCart.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnClearCart.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-			this.btnClearCart.ForeColor = System.Drawing.Color.White;
+			this.btnClearCart.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnClearCart.Location = new System.Drawing.Point(475, 585);
 			this.btnClearCart.Name = "btnClearCart";
 			this.btnClearCart.Size = new System.Drawing.Size(114, 42);
@@ -510,11 +573,13 @@
 			// 
 			// btnRemoveItem
 			// 
-			this.btnRemoveItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(76)))), ((int)(((byte)(60)))));
+			this.btnRemoveItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
 			this.btnRemoveItem.FlatAppearance.BorderSize = 0;
+			this.btnRemoveItem.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnRemoveItem.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnRemoveItem.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnRemoveItem.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-			this.btnRemoveItem.ForeColor = System.Drawing.Color.White;
+			this.btnRemoveItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnRemoveItem.Location = new System.Drawing.Point(595, 585);
 			this.btnRemoveItem.Name = "btnRemoveItem";
 			this.btnRemoveItem.Size = new System.Drawing.Size(125, 42);
@@ -525,11 +590,13 @@
 			// 
 			// btnSaveOnly
 			// 
-			this.btnSaveOnly.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(128)))), ((int)(((byte)(185)))));
+			this.btnSaveOnly.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
 			this.btnSaveOnly.FlatAppearance.BorderSize = 0;
+			this.btnSaveOnly.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnSaveOnly.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnSaveOnly.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnSaveOnly.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-			this.btnSaveOnly.ForeColor = System.Drawing.Color.White;
+			this.btnSaveOnly.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnSaveOnly.Location = new System.Drawing.Point(726, 585);
 			this.btnSaveOnly.Name = "btnSaveOnly";
 			this.btnSaveOnly.Size = new System.Drawing.Size(143, 42);
@@ -540,11 +607,13 @@
 			// 
 			// btnSaveAndPrint
 			// 
-			this.btnSaveAndPrint.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(204)))), ((int)(((byte)(113)))));
+			this.btnSaveAndPrint.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
 			this.btnSaveAndPrint.FlatAppearance.BorderSize = 0;
+			this.btnSaveAndPrint.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnSaveAndPrint.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnSaveAndPrint.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnSaveAndPrint.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-			this.btnSaveAndPrint.ForeColor = System.Drawing.Color.White;
+			this.btnSaveAndPrint.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnSaveAndPrint.Location = new System.Drawing.Point(875, 586);
 			this.btnSaveAndPrint.Name = "btnSaveAndPrint";
 			this.btnSaveAndPrint.Size = new System.Drawing.Size(125, 42);
@@ -555,11 +624,13 @@
 			// 
 			// btnCloseForm
 			// 
-			this.btnCloseForm.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(127)))), ((int)(((byte)(140)))), ((int)(((byte)(141)))));
+			this.btnCloseForm.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
 			this.btnCloseForm.FlatAppearance.BorderSize = 0;
+			this.btnCloseForm.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(159)))), ((int)(((byte)(105)))));
+			this.btnCloseForm.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(77)))), ((int)(((byte)(188)))), ((int)(((byte)(124)))));
 			this.btnCloseForm.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
 			this.btnCloseForm.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-			this.btnCloseForm.ForeColor = System.Drawing.Color.White;
+			this.btnCloseForm.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.btnCloseForm.Location = new System.Drawing.Point(1010, 586);
 			this.btnCloseForm.Name = "btnCloseForm";
 			this.btnCloseForm.Size = new System.Drawing.Size(80, 42);
@@ -586,7 +657,9 @@
 			// 
 			// txtcustomer_id
 			// 
+			this.txtcustomer_id.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.txtcustomer_id.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.txtcustomer_id.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtcustomer_id.Location = new System.Drawing.Point(367, 12);
 			this.txtcustomer_id.Name = "txtcustomer_id";
 			this.txtcustomer_id.Size = new System.Drawing.Size(90, 29);
@@ -595,7 +668,9 @@
 			// 
 			// txtProduct_name
 			// 
+			this.txtProduct_name.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.txtProduct_name.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+			this.txtProduct_name.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.txtProduct_name.Location = new System.Drawing.Point(475, 12);
 			this.txtProduct_name.Name = "txtProduct_name";
 			this.txtProduct_name.Size = new System.Drawing.Size(150, 29);
@@ -606,7 +681,7 @@
 			// 
 			this.lblExchangeRateTitle.AutoSize = true;
 			this.lblExchangeRateTitle.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-			this.lblExchangeRateTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(62)))), ((int)(((byte)(80)))));
+			this.lblExchangeRateTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.lblExchangeRateTitle.Location = new System.Drawing.Point(646, 9);
 			this.lblExchangeRateTitle.Name = "lblExchangeRateTitle";
 			this.lblExchangeRateTitle.Size = new System.Drawing.Size(199, 23);
@@ -628,6 +703,9 @@
 			// 
 			// cmbCurrencyMode
 			// 
+			this.cmbCurrencyMode.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+			this.cmbCurrencyMode.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+			this.cmbCurrencyMode.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
 			this.cmbCurrencyMode.FormattingEnabled = true;
 			this.cmbCurrencyMode.Location = new System.Drawing.Point(851, 8);
 			this.cmbCurrencyMode.Name = "cmbCurrencyMode";
@@ -639,7 +717,7 @@
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(246)))), ((int)(((byte)(250)))));
+			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(238)))), ((int)(((byte)(248)))), ((int)(((byte)(243)))));
 			this.ClientSize = new System.Drawing.Size(1106, 650);
 			this.Controls.Add(this.cmbCurrencyMode);
 			this.Controls.Add(this.btnClearCart);
@@ -656,6 +734,7 @@
 			this.Controls.Add(this.grpItemSelection);
 			this.Controls.Add(this.grpCustomerInfo);
 			this.Controls.Add(this.lblTitle);
+			this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(60)))), ((int)(((byte)(45)))));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
 			this.Name = "frmManageSale";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;

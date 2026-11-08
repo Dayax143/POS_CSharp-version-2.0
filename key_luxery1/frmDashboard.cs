@@ -1,4 +1,5 @@
-﻿using System;
+﻿using DocumentFormat.OpenXml.Bibliography;
+using System;
 using System.Drawing;
 using System.Windows.Forms;
 
@@ -48,10 +49,10 @@ namespace key_luxery1
 			if (!isAdmin)
 			{
 				// Reposition Non-Admin top tabs cleanly
-				btnSales.Location = new Point(241, 43);
-				pnlSale.Location = new Point(241, 86);
-				btnInvoice.Location = new Point(373, 43);
-				pnlInvoice.Location = new Point(373, 86);
+				//btnSales.Location = new Point(241, 43);
+				//pnlSale.Location = new Point(241, 86);
+				//btnInvoice.Location = new Point(373, 43);
+				//pnlInvoice.Location = new Point(373, 86);
 
 				// Default view for non-admin
 				LoadUserControl(new uSales(), pnlSale);
@@ -66,34 +67,48 @@ namespace key_luxery1
 		#endregion
 
 		#region High-Performance Dynamic Navigation (Lazy Loading)
-
-		private void LoadUserControl(UserControl uc, Panel activeIndicator)
+		private void LoadUserControl(object content, Panel activeIndicator)
 		{
-			// Reset all indicator panels visibility quickly
-			foreach (Control ctrl in pnlTopNav.Controls)
+			try
 			{
-				if (ctrl is Panel p && p != pnlTopNav) p.Visible = false;
+				// Reset all indicator panels visibility quickly
+				foreach (Control ctrl in pnlTopNav.Controls)
+				{
+					if (ctrl is Panel p && p != pnlTopNav) p.Visible = false;
+				}
+				foreach (Control ctrl in PnlSidebar.Controls)
+				{
+					if (ctrl is Panel p) p.Visible = false;
+				}
+
+				if (activeIndicator != null)
+					activeIndicator.Visible = true;
+
+				// 1. If the passed object is a Form (like frmReport), show it as a dialog
+				if (content is Form frm)
+				{
+					frm.ShowDialog();
+					return;
+				}
+
+				// 2. Otherwise, if it's a UserControl, inject it into the main content area
+				if (content is UserControl uc)
+				{
+					pnlMainContent.Controls.Clear();
+					uc.Dock = DockStyle.Fill;
+
+					// Pass role down if control supports it (e.g., uInvoice)
+					if (uc is uInvoice inv) inv.UserRole = this.UserRole;
+
+					pnlMainContent.Controls.Add(uc);
+					uc.BringToFront();
+				}
 			}
-			foreach (Control ctrl in PnlSidebar.Controls)
+			catch (Exception ex)
 			{
-				if (ctrl is Panel p) p.Visible = false;
+				MessageBox.Show("Error loading content: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
 			}
-
-			if (activeIndicator != null)
-				activeIndicator.Visible = true;
-
-			// Inject user control into main content area dynamically
-			pnlMainContent.Controls.Clear();
-			uc.Dock = DockStyle.Fill;
-
-			// Pass role down if control supports it (e.g., uInvoice)
-			if (uc is uInvoice inv) inv.UserRole = this.UserRole;
-
-			pnlMainContent.Controls.Add(uc);
-			uc.BringToFront();
 		}
-
-		#endregion
 
 		#region Navigation Click Events
 
@@ -114,12 +129,15 @@ namespace key_luxery1
 
 		private void btnExpense_Click(object sender, EventArgs e)
 		{
-			using (var expense = new frmExpense()) { expense.ShowDialog(); }
+			frmExpense expense = new frmExpense();
+			LoadUserControl(expense, pnlExpense);
 		}
 
 		private void btnReport_Click(object sender, EventArgs e)
 		{
-			using (var report = new frmReport()) { report.ShowDialog(); }
+			frmReport report = new frmReport();
+			// Pass the form and the indicator panel (assuming pnlReport is your indicator panel)
+			LoadUserControl(report, pnlReport);
 		}
 
 		private void BtnSidebar_Click(object sender, EventArgs e)
@@ -165,4 +183,13 @@ namespace key_luxery1
 
 		#endregion
 	}
+	#endregion // High-Performance Dynamic Navigation (Lazy Loading)
+
+	#region Navigation Click Events
+
+	#endregion // Navigation Click Events
+
+	#region Logout & Password Handling
+
+	#endregion // Logout & Password Handling
 }
