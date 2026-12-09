@@ -42,7 +42,7 @@ namespace key_luxery1
 				}
 
 				DialogResult confirm = MessageBox.Show($"Are you sure you want to recover {selectedIDs.Count} selected product(s)?",
-													   "Confirm Multiple Delete", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+													   "Confirm Multiple Recover", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
 				if (confirm == DialogResult.Yes)
 				{
@@ -142,21 +142,71 @@ namespace key_luxery1
 			}
 		}
 
-		private void txtSearchFilter_TextChanged(object sender, EventArgs e)
-		{
-			LoadProductsData(txtSearchFilter.Text.Trim(), cmbFilterCategory.SelectedItem?.ToString());
-		}
+		//private void txtSearchFilter_TextChanged(object sender, EventArgs e)
+		//{
+		//	LoadProductsData(txtSearchFilter.Text.Trim(), cmbFilterCategory.SelectedItem?.ToString());
+		//}
 
-		private void cmbFilterCategory_SelectedIndexChanged(object sender, EventArgs e)
-		{
-		
-			LoadProductsData(txtSearchFilter.Text.Trim(), cmbFilterCategory.SelectedItem?.ToString());
-		}
-
+		//private void cmbFilterCategory_SelectedIndexChanged(object sender, EventArgs e)
+		//{		
+		//	LoadProductsData(txtSearchFilter.Text.Trim(), cmbFilterCategory.SelectedItem?.ToString());
+		//}
 
 		private void frmRecoverProduct_Load(object sender, EventArgs e)
 		{
 			LoadProductsData();
+		}
+
+		private void btnDelete_Click(object sender, EventArgs e)
+		{
+			try
+			{
+				List<string> selectedIDs = new List<string>();
+
+				foreach (DataGridViewRow row in dgvProducts.Rows)
+				{
+					bool isChecked = Convert.ToBoolean(row.Cells["chkSelect"].Value);
+					if (isChecked)
+					{
+						string productId = row.Cells["ID"].Value.ToString();
+						selectedIDs.Add(productId);
+					}
+				}
+
+				if (selectedIDs.Count == 0)
+				{
+					MessageBox.Show("Please check at least one product checkbox to delete.", "No Selection", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+					return;
+				}
+
+				DialogResult confirm = MessageBox.Show($"Are you sure you want to delete {selectedIDs.Count} selected product(s)?",
+													   "Confirm Multiple Delete", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+				if (confirm == DialogResult.Yes)
+				{
+					try
+					{
+						string idsString = string.Join(",", selectedIDs);
+						string query = $"Delete from tblProduct WHERE product_id IN ({idsString})";
+
+						db.ExecuteQueries(query);
+
+						MessageBox.Show("Selected products deleted successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+						// Reload grid data and categories
+						LoadProductsData(txtSearchFilter.Text.Trim(), cmbFilterCategory.SelectedItem?.ToString());
+						LoadCategories();
+					}
+					catch (Exception ex)
+					{
+						MessageBox.Show($"Error deleting products: {ex.Message}", "Database Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+					}
+				}
+			}
+			catch (Exception ex)
+			{
+				MessageBox.Show(ex.Message);
+			}
 		}
 	}
 }

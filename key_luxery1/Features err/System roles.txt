@@ -1,0 +1,53 @@
+Form / Control Name,Admin,Manager,Cashier,User (Standard)
+frmSplash.cs / frmLogin.cs / frmForgotPassword.cs / frmChangePassword.cs,All,All,All,All
+frmDashboard.cs / uHome.cs,Full Access,Full Access,Limited (Sales summary only),View Only / Landing
+frmNewSale.cs / frmManageSale.cs / uSales.cs,Full Access,Full Access,Full Access (Primary task),View Only
+frmManageCustomer.cs / uCustomer.cs / frmCustomerHistory.cs,Full Access,Full Access,Add / View,View Only
+frmManageProduct.cs / uProducts.cs,Full Access,Full Access,View Only,View Only
+frmStock.cs / frmRecoverProduct.cs,Full Access,Full Access,No Access,No Access
+frmManagePayment.cs / uPayments.cs / frmManageInvoice.cs / uInvoice.cs,Full Access,Full Access,Create / Process,View Own Transactions
+frmExpense.cs,Full Access,Full Access,No Access,No Access
+frmReport.cs,Full Access,Full Access (Sales/Stock),No Access,No Access
+frmManageUser.cs / uManageUsers.cs,Full Access,No Access,No Access,No Access
+frmConfig.cs / uSettings.cs,Full Access,Limited Settings,No Access,No Access
+
+
+
+
+
+Recommended Access Breakdown by Role
+1. Administrator (admin)
+Access Level: Full system access.
+
+Permissions: Can access every form, including user management (frmManageUser.cs / uManageUsers.cs), system configurations (frmConfig.cs / uSettings.cs), inventory recovery (frmRecoverProduct.cs), and financial reports (frmReport.cs).
+
+2. Manager (manager)
+Access Level: Operational and oversight control.
+
+Permissions: Can manage products, stock levels, sales, invoices, customer records, and view business reports (frmReport.cs). Excluded from creating or deleting other administrative user accounts and low-level system configuration.
+
+3. Cashier (cashier)
+Access Level: Transaction-focused front-office access.
+
+Permissions: Optimized strictly for daily sales operations. Access is focused on frmNewSale.cs, frmManageSale.cs, processing payments (frmManagePayment.cs), looking up customer history, and basic product browsing. Blocked from stock adjustments, expenses, reports, and user administration.
+
+4. Standard User (user)
+Access Level: Restricted or view-only operational access.
+
+Permissions: Typically limited to viewing dashboards, checking product catalogs, or viewing personal transaction history, depending on your organization's workflow requirements.
+
+Implementation Tip in C# WinForms
+You can easily enforce this upon login by passing the user's role string to your main dashboard or MDI parent form and enabling/disabling menu items or hiding forms based on the role:
+
+C#
+// Example inside frmDashboard.cs or your Main Form load event
+if (currentUserRole == "Cashier")
+{
+    btnManageUsers.Visible = false;
+    btnReports.Visible = false;
+    btnSettings.Visible = false;
+}
+else if (currentUserRole == "Manager")
+{
+    btnManageUsers.Visible = false;
+}

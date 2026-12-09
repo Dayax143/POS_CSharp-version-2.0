@@ -42,6 +42,8 @@ namespace key_luxery1
 			{
 				txtDiscount.ReadOnly = false;
 			}
+
+			txtSearchProduct.Focus();
 		}
 
 		// --- 1. CREATE INVOICE IMMEDIATELY UPON OPENING FORM ---
@@ -111,8 +113,9 @@ namespace key_luxery1
 		}
 
 		// --- 2. FIND PRODUCT BY NAME & FETCH DATA ---
-		private void btnFindProduct_Click(object sender, EventArgs e)
+		public void findProduct()
 		{
+			
 			string searchName = txtSearchProduct.Text.Trim();
 			if (string.IsNullOrEmpty(searchName))
 			{
@@ -139,6 +142,63 @@ namespace key_luxery1
 				else
 				{
 					MessageBox.Show("No active product found with that name.", "Not Found", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+					foundProductId = "";
+				}
+			}
+			catch (Exception ex)
+			{
+				MessageBox.Show("Error finding product: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+			}
+		}
+		private void btnFindProduct_Click(object sender, EventArgs e)
+		{
+			findProduct();
+		}
+
+
+		private void txtSearchProduct_KeyDown(object sender, KeyEventArgs e)
+		{
+			if (e.KeyCode != Keys.Enter)
+			{
+				return;
+			}
+
+			e.SuppressKeyPress = true; // Prevents Windows "ding" sound on Enter
+
+			string barcode = txtSearchProduct.Text.Trim();
+			if (string.IsNullOrEmpty(barcode))
+			{
+				return;
+			}
+
+			// TODO: Look up `barcode` in your database or inventory logic here
+
+			string searchName = txtSearchProduct.Text.Trim();
+			if (string.IsNullOrEmpty(searchName))
+			{
+				MessageBox.Show("Please enter a product name to search.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+				return;
+			}
+
+			try
+			{
+				DataTable dt = sharedClass.GetData($"SELECT product_id, product_name, price, quantity FROM tblProduct WHERE barcode = '{searchName}' AND deleted = 0");
+
+				if (dt.Rows.Count > 0)
+				{
+					DataRow row = dt.Rows[0];
+					foundProductId = row["product_id"].ToString();
+					foundProductName = row["product_name"].ToString();
+					foundProductPrice = Convert.ToDecimal(row["price"]);
+					foundProductStock = Convert.ToInt32(row["quantity"]);
+
+					txtSearchProduct.Text = foundProductName;
+					MessageBox.Show($"Product Found!\nName: {foundProductName}\nPrice: ${foundProductPrice:N2}\nIn Stock: {foundProductStock}",
+						"Product Match", MessageBoxButtons.OK, MessageBoxIcon.Information);
+				}
+				else
+				{
+					MessageBox.Show("No active product found with that barcode.", "Not Found", MessageBoxButtons.OK, MessageBoxIcon.Warning);
 					foundProductId = "";
 				}
 			}
@@ -907,7 +967,7 @@ namespace key_luxery1
 				historyForm.CustomerName = txtCustomer_name.Text.Trim();
 				historyForm.ShowDialog();
 			}
-			else if (currentAction =="Register")
+			else if (currentAction == "Register")
 			{
 				// Default action: Search
 				RegisterCustomer();
@@ -947,5 +1007,11 @@ namespace key_luxery1
 		{
 
 		}
+
+		private void txtSearchProduct_TextChanged(object sender, EventArgs e)
+		{
+
+		}
+
 	}
 }
